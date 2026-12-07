@@ -41,17 +41,4 @@ cd ClothNest
 
 Open `Home_page.html` in your preferred web browser.
 
-## 🌐 Live Demo
 
-Coming Soon!
-
-## 👨‍💻 Developer
-
-**Md Rezwan Nabi**
-
-- GitHub: [@Rezwan-Nabi](https://github.com/Rezwan-Nabi)
-- Repository: [ClothNest](https://github.com/Rezwan-Nabi/ClothNest)
-
----
-
-⭐ If you find this project interesting, feel free to explore the repository!
